@@ -7,7 +7,6 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Desarrollador+Backend;Estudiante+de+Ingenier%C3%ADa+en+Sistemas+(UTN+FRVM)" />
 
 Diseño y construyo APIs y bases de datos con Python, FastAPI, NestJS y PostgreSQL.<br>
-Busco mi primera experiencia profesional o pasantía como desarrollador backend.
 
 <a href="https://lucasponce.netlify.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/lucasponnce">LinkedIn</a> · <a href="mailto:luucasponnce75@gmail.com">Email</a>
 
